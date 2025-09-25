@@ -66,5 +66,3 @@ cv2.imshow('XYZ image',xyz_cv)
 
 cv2.waitKey(0) #bấm bất kỳ nút nào để tắt ảnh
 cv2.destroyAllWindows() #giải phóng bộ nhớ
-# print(xyz_img_matrix.shape)
-# print(xyz_img_matrix)
