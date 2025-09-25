@@ -24,3 +24,8 @@ image = PhotoImage(file= r'ute.jpg')
 img = image.subsample(2, 2)
 logo = Label(app,image=img)
 logo.pack()
+#Chọn file ảnh
+filehinh = filedialog.askopenfilename(title='Chọn ảnh cần xử lý', filetypes=[('Image files', ('.jpg', '.png'))])
+print(filehinh)
+#đọc ảnh dùng PIL và dùng ảnh PIL để xử lý tính toán thay vì dùng emgucv
+imgPIL=Image.open(filehinh)
